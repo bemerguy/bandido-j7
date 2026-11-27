@@ -1,5 +1,5 @@
 #!/bin/bash
-export CROSS_COMPILE=/home/me/x-tools/14.1/bin/aarch64-linux-gnu-
+export CROSS_COMPILE=/home/me/x-tools/14.1forsize/bin/aarch64-linux-gnu-
 export ARCH=arm64
 
 DATE_START=$(date +"%s")
